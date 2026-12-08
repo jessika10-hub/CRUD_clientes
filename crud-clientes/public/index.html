@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cadastro de clientes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="cabecalho">
+      <h1>Cadastro de clientes</h1>
+    </header>
+
+    <form id="form-cliente">
+      <label>
+        Nome
+        <input name="nome" autocomplete="name" required>
+      </label>
+
+      <label>
+        E-mail
+        <input name="email" type="email" autocomplete="email" required>
+      </label>
+
+      <label>
+        Celular
+        <input name="celular" type="tel" autocomplete="tel">
+      </label>
+
+      <label>
+        Endereço
+        <input name="endereco" type="text" autocomplete="street-address">
+      </label>
+
+      <div class="acoes acoes-formulario">
+        <button id="salvar" type="submit">Cadastrar cliente</button>
+        <button id="cancelar" type="button" hidden>Cancelar edição</button>
+      </div>
+    </form>
+
+    <p id="mensagem" role="status"></p>
+
+    <section aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">Clientes cadastrados</h2>
+
+      <div class="acoes acoes-lista">
+        <button id="editar-cliente" type="button" disabled>Editar</button>
+        <button id="excluir-cliente" type="button" disabled>Excluir</button>
+      </div>
+
+      <ul id="lista-clientes"></ul>
+    </section>
+  </main>
+</body>
+</html>

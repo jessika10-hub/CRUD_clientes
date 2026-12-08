@@ -1,0 +1,25 @@
+{
+  "clientes": [
+    {
+      "nome": "Geraldo Alberto",
+      "email": "alb.geraldo@gmail.com",
+      "celular": "(11) 98726-1136",
+      "id": 4,
+      "endereco": "Rua B, 789, bairro campinas"
+    },
+    {
+      "nome": "Diego Alves",
+      "email": "d.a@a.com.br",
+      "celular": "(48) 9756-4577",
+      "endereco": "rua a, 458, bairro sobral",
+      "id": 7
+    },
+    {
+      "nome": "Joanderson Silva",
+      "email": "joand.s@a.com.br",
+      "celular": "(48) 9874-2587",
+      "endereco": "rua delamar da silva, 485, bairro campinas",
+      "id": 9
+    }
+  ]
+}
